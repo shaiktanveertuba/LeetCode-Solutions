@@ -40,7 +40,7 @@ Result = 32 - 11 = 21
 
 - **Language**: Java
 - **Runtime**: 0 ms
-- **Memory**: 41.4 MB
+- **Memory**: 41.2 MB
 
 ---
 
