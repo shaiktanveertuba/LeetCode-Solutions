@@ -43,8 +43,8 @@ Notice that the answer must be a substring, "pwke" is a subsequence and not a su
 ## Solution
 
 - **Language**: Java
-- **Runtime**: 69 ms
-- **Memory**: 47.3 MB
+- **Runtime**: 63 ms
+- **Memory**: 47.4 MB
 
 ---
 
