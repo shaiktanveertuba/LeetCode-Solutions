@@ -41,7 +41,7 @@ Example 2:
 
 - **Language**: Java
 - **Runtime**: 0 ms
-- **Memory**: 41.8 MB
+- **Memory**: 42 MB
 
 ---
 
