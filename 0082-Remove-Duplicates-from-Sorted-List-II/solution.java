@@ -20,11 +20,10 @@ class Solution {
                    current.val == current.next.val) {
                 current = current.next;
             }
-
             if (prev.next == current) {
                 prev = prev.next;
             } else {
-                prev.next = current.next;
+                prev = current.next;
             }
 
             current = current.next;
