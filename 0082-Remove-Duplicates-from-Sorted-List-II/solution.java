@@ -23,7 +23,7 @@ class Solution {
             if (prev.next == current) {
                 prev = prev.next;
             } else {
-                prev = current.next;
+                prev= current.next;
             }
 
             current = current.next;
