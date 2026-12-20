@@ -43,8 +43,8 @@ Only 1771 contains an even number of digits.
 ## Solution
 
 - **Language**: Java
-- **Runtime**: 0 ms
-- **Memory**: 42.1 MB
+- **Runtime**: 1 ms
+- **Memory**: 44.1 MB
 
 ---
 
