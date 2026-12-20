@@ -17,6 +17,7 @@ class Solution {
         }
         return cnt;
         */
+        // optimal solution
         int count = 0;
 		for (int x : nums) {
         int digits = (int) Math.log10(x) + 1;
