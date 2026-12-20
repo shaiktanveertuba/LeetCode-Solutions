@@ -44,7 +44,7 @@ Only 1771 contains an even number of digits.
 
 - **Language**: Java
 - **Runtime**: 1 ms
-- **Memory**: 44.1 MB
+- **Memory**: 44.3 MB
 
 ---
 
