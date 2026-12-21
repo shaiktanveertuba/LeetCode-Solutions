@@ -47,8 +47,7 @@ class Solution {
         if(fo==0){
             return min;
         }
-        else{
+    
             return -1;
-        }
     }
 }
