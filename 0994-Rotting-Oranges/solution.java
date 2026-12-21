@@ -4,7 +4,6 @@ class Solution {
         int nr=grid.length;
         int nc=grid[0].length;
         Queue<int[]> q=new LinkedList<>();
-
         int fo=0;
         for(int i=0;i<=nr-1;i++){
             for(int j=0;j<=nc-1;j++){
@@ -20,8 +19,8 @@ class Solution {
             return 0;
         }
         int min=0;
-
-        int[][] dir={{0,1},{0,-1},{1,0},{-1,0}}; // right,left,down,up
+       // int[][] dir={{0,1},{0,-1},{1,0},{-1,0}}; // right,left,down,up
+       int[][] dir={{0,1},{0,-1},{-1,0},{1,0}};// right,left,up,down
         while(!q.isEmpty() && fo>0){
             int size=q.size();
             min++;
@@ -29,7 +28,6 @@ class Solution {
                 int[] ele=q.poll();
                 int x=ele[0];
                 int y=ele[1];// both gives the location of rotten oragne
-
                 for(int[] cor:dir){
                     int row=x+cor[0];
                     int col=y+cor[1];
@@ -44,10 +42,10 @@ class Solution {
                 }
             }
         }
+        // return (fo==0)?min:-1;
         if(fo==0){
             return min;
         }
-    
-            return -1;
+        return -1;
     }
 }
