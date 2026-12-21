@@ -20,7 +20,8 @@ class Solution {
         }
         int min=0;
        // int[][] dir={{0,1},{0,-1},{1,0},{-1,0}}; // right,left,down,up
-       int[][] dir={{0,1},{0,-1},{-1,0},{1,0}};// right,left,up,down
+      // int[][] dir={{0,1},{0,-1},{-1,0},{1,0}};// right,left,up,down
+       int[][] dir={{0,-1},{0,1},{1,0},{-1,0}};// left.right.up,down
         while(!q.isEmpty() && fo>0){
             int size=q.size();
             min++;
