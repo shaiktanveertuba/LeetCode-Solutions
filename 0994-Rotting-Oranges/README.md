@@ -55,8 +55,8 @@ Example 3:
 ## Solution
 
 - **Language**: Java
-- **Runtime**: 0 ms
-- **Memory**: 41.9 MB
+- **Runtime**: 2 ms
+- **Memory**: 43.8 MB
 
 ---
 
