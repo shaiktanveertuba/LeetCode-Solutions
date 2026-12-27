@@ -53,7 +53,7 @@ Since `timer = 5`, it does not satisfy any of the given conditions, the answer i
 
 - **Language**: Java
 - **Runtime**: 1 ms
-- **Memory**: 43.1 MB
+- **Memory**: 43 MB
 
 ---
 
